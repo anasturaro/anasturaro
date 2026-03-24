@@ -13,7 +13,7 @@ Olá me chamo Ana Thaisa, sou formada em Engenharia da Computação pela UNIFEV 
 ![MBTI](https://img.shields.io/badge/MBTI-INTJ-8A2BE2?style=for-the-badge&logo=psychology&logoColor=white)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/seu-link-aqui">
+  <a href="https://www.linkedin.com/in/www.linkedin.com/in/ana-thaisa-sturaro">
     <img src="https://img.shields.io/badge/LinkedIn-4da6ff?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/anasturaro">
@@ -30,15 +30,13 @@ Olá me chamo Ana Thaisa, sou formada em Engenharia da Computação pela UNIFEV 
 
 <div align="center">
 
-<div style="background: linear-gradient(135deg, #0a0f2c, #1a0f3c, #2a145c); border-radius:12px; padding:15px; width:80%; max-width:700px; box-shadow: 0 0 20px rgba(138,43,226,0.3);">
+<div style="background:#0a0f2c; border-radius:12px; padding:15px; width:80%; text-align:left;">
 
-<div style="display:flex; gap:6px; margin-bottom:10px;">
-  <div style="width:12px; height:12px; background:#4da6ff; border-radius:50%;"></div> <!-- azul -->
-  <div style="width:12px; height:12px; background:#8a2be2; border-radius:50%;"></div> <!-- roxo -->
-  <div style="width:12px; height:12px; background:#ff4fd8; border-radius:50%;"></div> <!-- rosa -->
+<div>
+🔵 🟣 🔴
 </div>
 
-<pre style="text-align:left; color:#e6e6fa; font-family:monospace;">
+<pre>
 
 ana@sec:~$ whoami
 Ana Thaisa Sturaro
