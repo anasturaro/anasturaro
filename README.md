@@ -13,7 +13,7 @@ Olá me chamo Ana Thaisa, sou formada em Engenharia da Computação pela UNIFEV 
 ![MBTI](https://img.shields.io/badge/MBTI-INTJ-8A2BE2?style=for-the-badge&logo=psychology&logoColor=white)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/ana-thaisa-sturaro">
+  <a href="https://www.linkedin.com/in/ana-thaisa-sturaro">
     <img src="https://img.shields.io/badge/LinkedIn-4da6ff?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/anasturaro">
@@ -22,21 +22,19 @@ Olá me chamo Ana Thaisa, sou formada em Engenharia da Computação pela UNIFEV 
 </p>
 
 ## Skills
-
+<table>
+<tr>
+<td>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cs,java,linux,windows,html,css,js,postgres,bootstrap,php" />
 </p>
+</td>
+</tr>
+</table>
 
-
-<div align="center">
-
-<div style="background:#0a0f2c; border-radius:12px; padding:15px; width:80%; text-align:left;">
-
-<div>
-🔵 🟣 🔴
-</div>
 
 <pre>
+🟣 🔵 🔴  Terminal — ana@sec: ~/github.com/anasturaro
 
 ana@sec:~$ whoami
 Ana Thaisa Sturaro
@@ -52,15 +50,18 @@ ana@sec:~$ skills
 ana@sec:~$ status
 [✔] Studying Cybersecurity
 [✔] Building Projects
-
 ana@sec:~$ _
 </pre>
 
-</div>
-</div>
 
-
+<table>
+<tr>
+<td>
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anasturaro&show_icons=true&theme=radical"/>
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasturaro&layout=compact&theme=radical"/>
 </p>
+
+</td>
+</tr>
+</table>
